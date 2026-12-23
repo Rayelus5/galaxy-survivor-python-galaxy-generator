@@ -1,0 +1,69 @@
+# Configuración general del generador. «ElClub Nebula» es la región del cielo del lore de Galaxy Survivor.
+# Cualquier cambio en este archivo cambia el resultado. Después de la generación final, no tocar sin regenerar.
+
+collection:
+  name: "ElClub Nebula"
+  author: "Raimundo Palma Méndez"
+  total: 1000
+  first_id: 1
+
+seeds:
+  master: 20261104          # semilla maestra: define toda la colección
+  shuffle: 1104202611       # semilla del barajado final. Decide el número de cada galaxia
+
+catalog:
+  designation_format: "GX-{id:04d}"
+  name_blocklist: []        # nombres propios que no deben salir nunca (en minúsculas)
+
+render:
+  width: 2048
+  height: 2048
+  format: "png"
+  background_color: "05060A"
+  blackbody_mix: 0.3        # tinte de cuerpo negro de las estrellas (cada paleta puede cambiarlo)
+  density_gain: 1.55        # contraste del campo de densidad: t = 1 − exp(−gain · densidad)
+  # Todas las piezas se dibujan en braille: cada carácter es una celda de 2×4 puntos.
+  # Los puntos se dibujan directamente (con antialiasing), sin depender de ninguna fuente.
+  braille:
+    columns: 192            # 192 caracteres × 2 = 384 puntos de ancho
+    dot_radius: 0.19        # radio del punto, relativo al ancho de la celda
+    glint_radius: 0.23      # radio de los puntos de las estrellas brillantes
+    dither: "bayer4"        # tramado ordenado 4×4 para encender o apagar cada punto
+    dither_jitter: 0.25     # mezcla de azar en el umbral (0 = Bayer puro) para romper patrones regulares
+    min_density: 0.035      # por debajo de esta densidad no se enciende ningún punto
+
+postfx:
+  glow: { enabled: true, strength: 1.0, radii: [6, 18, 48], weights: [0.45, 0.30, 0.22] }
+  vignette: 0.35
+  grain: 0.0               # sin grano: el fondo comprime bien y cada PNG pesa un tercio
+  # Desactivados en general: el efecto CRT es exclusivo de la paleta Amber CRT (palettes.yaml → postfx).
+  scanlines: false          # o { period: px entre líneas, depth: oscurecimiento 0–1 }
+  chromatic_aberration: 0   # desplazamiento de los canales rojo y azul, en px
+
+rarity:
+  method: "information_content"   # score = Σ −log2(frecuencia de cada valor)
+  include_numeric: false
+  tolerance: 0.20                 # desviación relativa máxima entre la frecuencia real y la esperada
+  quotas:                         # valores ultra-raros con un número exacto de piezas
+    phenomenon:
+      from: none                  # se asignan, al azar con semilla, a piezas que sacaron este valor
+      values: { einstein_ring: 12, anomaly: 3 }
+  tiers:                          # proporción de la colección, de más común a más rara
+    - { key: common,    name: "Common",    share: 0.50 }
+    - { key: uncommon,  name: "Uncommon",  share: 0.25 }
+    - { key: rare,      name: "Rare",      share: 0.15 }
+    - { key: epic,      name: "Epic",      share: 0.07 }
+    - { key: legendary, name: "Legendary", share: 0.03 }
+
+shuffle:
+  enabled: true
+
+validation:
+  determinism_samples: 5          # galaxias al azar que se vuelven a dibujar y se comparan byte a byte
+  max_image_mb: 10                # aviso por encima
+  min_lit_fraction: 0.01          # aviso si menos del 1 % de la imagen tiene luz (imagen vacía)
+  max_burnt_fraction: 0.03        # aviso si más del 3 % está al blanco (imagen quemada)
+  near_duplicate_bits: 12         # aviso si dos imágenes se parecen tanto (dHash de 256 bits)
+
+output:
+  dir: "output"

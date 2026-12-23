@@ -1,0 +1,6 @@
+# Versiones exactas: garantizan que la colección se regenere byte a byte en este entorno.
+numpy==2.5.4
+pillow==13.0.0
+PyYAML==6.0.3
+scipy==1.18.1
+pytest==9.2.0

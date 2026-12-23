@@ -1,0 +1,64 @@
+# Textos de los metadatos (en inglés).
+# Las {llaves} se rellenan con los datos de cada galaxia. Cambiar un texto solo cambia los JSON, no las imágenes.
+
+collection_description: >-
+  ElClub Nebula is a survey of 1,000 galaxies in a fictional corner of the universe, catalogued by an old
+  observatory terminal that transcribes the sky in Braille. Every galaxy is generated from a single seed and
+  drawn dot by dot.
+
+# Frases: {galaxy} y {phenomenon} se construyen con las tablas de abajo.
+galaxy_description: >-
+  {designation} · {proper_name}. {galaxy} {phenomenon}Transcribed in Braille by the ECN Survey Terminal.
+  {coordinates} · {distance} · {age} · {stars} · apparent magnitude {magnitude}.
+
+# Región ficticia del cielo donde está la Nebulosa ElClub: todas las coordenadas caen dentro.
+sky_region:
+  ra_hours: [13.6, 15.2]
+  dec_degrees: [29.0, 47.0]
+
+phrases:
+  size:
+    compact: "compact"
+    medium: "mid-sized"
+    large: "large"
+    colossal: "colossal"
+  inclination:
+    face_on: "face-on"
+    tilted: "tilted"
+    edge_on: "edge-on"
+  galaxy_type:
+    spiral: "spiral galaxy"
+    barred_spiral: "barred spiral"
+    elliptical: "elliptical galaxy"
+    lenticular: "lenticular galaxy"
+    irregular: "irregular galaxy"
+    ring: "ring galaxy"
+    dwarf: "dwarf galaxy"
+    merger: "galaxy merger"
+  arms:
+    "2": "two arms"
+    "3": "three arms"
+    "4": "four arms"
+    "5": "five arms"
+    "6": "six arms"
+  core:
+    faint: "a faint core"
+    bright: "a bright core"
+    quasar: "a quasar core"
+    double_nucleus: "a double nucleus"
+  background:
+    deep_void: "adrift in the deep void"
+    starfield: "set against a dense starfield"
+    nebular_dust: "veiled in nebular dust"
+    cosmic_web: "threaded through the cosmic web"
+    cmb: "over the faint glow of the microwave background"
+  phenomenon:
+    none: ""
+    supernova: "A supernova blazes among its stars."
+    satellite_galaxy: "A satellite galaxy drifts at its side."
+    globular_cluster: "Globular clusters swarm in its halo."
+    comet: "A comet streaks across the foreground."
+    relativistic_jets: "Relativistic jets erupt from its core."
+    pulsar: "A pulsar beams nearby."
+    einstein_ring: "Its gravity bends a distant galaxy into an Einstein ring."
+    anomaly: "The terminal's signal broke up mid-scan."

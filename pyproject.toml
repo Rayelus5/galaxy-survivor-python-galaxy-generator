@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "galaxy-generator"
+version = "1.0.0"
+description = "Galaxy Survivor | Python Galaxy Generator: galaxias procedurales dibujadas en braille."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Raimundo Palma Méndez" }]
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=2.0",
+    "pillow>=10.1",
+    "pyyaml>=6.0",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+# Entorno de Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# Claves y secretos: nunca se suben
+.env
+
+# Resultados generados (se reproducen con `python -m galaxy_generator generate`)
+output/

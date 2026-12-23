@@ -1,0 +1,40 @@
+# Selección de muestras para revisar la estética.
+# Cubre los 8 tipos de galaxia, las 11 paletas, los 4 núcleos, las 3 inclinaciones (solo en galaxias de disco) y los 5 fondos.
+# Los rasgos que no se fijan aquí se sortean con la semilla del `id`.
+
+showcase:
+  - { id: 1,  traits: { galaxy_type: spiral,        arms: "2", palette: andromeda_blue, inclination: face_on, core: bright,         background: starfield,    size: large } }
+  - { id: 2,  traits: { galaxy_type: barred_spiral, arms: "2", palette: amber_crt,      inclination: tilted,  core: bright,         background: nebular_dust, size: large } }
+  - { id: 3,  traits: { galaxy_type: spiral,        arms: "4", palette: terminal_green, inclination: face_on, core: quasar,         background: deep_void,    size: colossal } }
+  - { id: 4,  traits: { galaxy_type: elliptical,               palette: solar_gold,                          core: bright,         background: cosmic_web,   size: medium } }
+  - { id: 5,  traits: { galaxy_type: lenticular,               palette: monochrome,     inclination: tilted,  core: faint,          background: starfield,    size: large } }
+  - { id: 6,  traits: { galaxy_type: irregular,                palette: emerald_void,                        core: faint,          background: nebular_dust, star_density: dense } }
+  - { id: 7,  traits: { galaxy_type: ring,                     palette: crimson_nebula, inclination: face_on, core: bright,         background: deep_void,    size: large } }
+  - { id: 8,  traits: { galaxy_type: dwarf,                    palette: ultraviolet,                         core: faint,          background: starfield,    size: medium, star_density: sparse } }
+  - { id: 9,  traits: { galaxy_type: merger,                   palette: neon_synapse,                        core: double_nucleus, background: cosmic_web,   size: large } }
+  - { id: 10, traits: { galaxy_type: spiral,        arms: "2", palette: solar_gold,     inclination: edge_on, core: bright,         background: starfield,    size: colossal } }
+  - { id: 11, traits: { galaxy_type: barred_spiral, arms: "3", palette: prismatic,      inclination: face_on, core: quasar,         background: deep_void,    size: large } }
+  - { id: 12, traits: { galaxy_type: spiral,        arms: "3", palette: antimatter,     inclination: face_on, core: bright,                                   size: large } }
+  - { id: 13, traits: { galaxy_type: spiral,        arms: "5", palette: crimson_nebula, inclination: face_on, core: bright,         background: cmb,          star_density: saturated } }
+  - { id: 14, traits: { galaxy_type: elliptical,               palette: ultraviolet,                         core: quasar,         background: deep_void,    size: large } }
+  - { id: 15, traits: { galaxy_type: barred_spiral, arms: "2", palette: emerald_void,   inclination: tilted,  core: bright,         background: cosmic_web,   star_density: dense } }
+  - { id: 16, traits: { galaxy_type: spiral,        arms: "3", palette: andromeda_blue, inclination: tilted,  core: double_nucleus, background: nebular_dust, size: colossal } }
+
+# Selección para revisar los fenómenos: dos ejemplos de cada uno, sobre tipos y paletas distintos.
+phenomena:
+  - { id: 101, traits: { phenomenon: supernova,         galaxy_type: spiral,        arms: "2", palette: andromeda_blue, inclination: face_on, core: bright, background: starfield,  size: large } }
+  - { id: 102, traits: { phenomenon: supernova,         galaxy_type: elliptical,               palette: crimson_nebula,                       core: bright, background: deep_void,  size: medium } }
+  - { id: 103, traits: { phenomenon: satellite_galaxy,  galaxy_type: spiral,        arms: "3", palette: emerald_void,   inclination: tilted,  core: bright, background: deep_void,  size: large } }
+  - { id: 104, traits: { phenomenon: satellite_galaxy,  galaxy_type: lenticular,               palette: solar_gold,     inclination: face_on, core: faint,  background: starfield,  size: medium } }
+  - { id: 105, traits: { phenomenon: globular_cluster,  galaxy_type: elliptical,               palette: ultraviolet,                          core: bright, background: deep_void,  size: large } }
+  - { id: 106, traits: { phenomenon: globular_cluster,  galaxy_type: barred_spiral, arms: "2", palette: monochrome,     inclination: face_on, core: bright, background: starfield,  size: medium } }
+  - { id: 107, traits: { phenomenon: comet,             galaxy_type: spiral,        arms: "4", palette: terminal_green, inclination: face_on, core: bright, background: deep_void,  size: medium } }
+  - { id: 108, traits: { phenomenon: comet,             galaxy_type: irregular,                palette: neon_synapse,                         core: faint,  background: starfield,  size: medium } }
+  - { id: 109, traits: { phenomenon: relativistic_jets, galaxy_type: elliptical,               palette: andromeda_blue,                       core: quasar, background: deep_void,  size: large } }
+  - { id: 110, traits: { phenomenon: relativistic_jets, galaxy_type: spiral,        arms: "2", palette: amber_crt,      inclination: tilted,  core: quasar, background: cosmic_web, size: large } }
+  - { id: 111, traits: { phenomenon: pulsar,            galaxy_type: ring,                     palette: crimson_nebula, inclination: face_on, core: bright, background: deep_void,  size: large } }
+  - { id: 112, traits: { phenomenon: pulsar,            galaxy_type: spiral,        arms: "3", palette: prismatic,      inclination: face_on, core: bright, background: deep_void,  size: medium } }
+  - { id: 113, traits: { phenomenon: einstein_ring,     galaxy_type: elliptical,               palette: solar_gold,                           core: bright, background: deep_void,  size: medium } }
+  - { id: 114, traits: { phenomenon: einstein_ring,     galaxy_type: barred_spiral, arms: "2", palette: emerald_void,   inclination: face_on, core: quasar, background: starfield,  size: large } }
+  - { id: 115, traits: { phenomenon: anomaly,           galaxy_type: spiral,        arms: "2", palette: andromeda_blue, inclination: face_on, core: bright, background: nebular_dust, size: large } }
+  - { id: 116, traits: { phenomenon: anomaly,           galaxy_type: merger,                   palette: antimatter,                           core: bright,                           size: large } }
